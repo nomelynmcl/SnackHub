@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Main white snack body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,50m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- Red topping on top right -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M70,25c10,5 20,20 20,35s-10,30 -25,35s-30,-5 -35,-20c-5,-15 10,-35 40,-50z" />
+    <!-- Sesame seeds -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M40,60h4v4h-4z M55,75h4v4h-4z M65,65h4v4h-4z M45,45h4v4h-4z M35,55h4v4h-4z" />
+</vector>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Box background -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M10,140 L190,140 L175,190 L25,190 Z" />
+
+    <!-- Top Row of Graham Balls matching the photo colors -->
+    <!-- Yellow Ball -->
+    <path android:fillColor="#8D6E63" android:pathData="M40,50c-15,0 -28,12 -28,28s12,28,28,28s28,-12,28,-28S55,50 40,50z" />
+    <path android:fillColor="#FFEB3B" android:pathData="M25,65h30v4h-30z M30,75h20v4h-20z" />
+
+    <!-- Pink Ball -->
+    <path android:fillColor="#8D6E63" android:pathData="M100,40c-15,0 -28,12 -28,28s12,28,28,28s28,-12,28,-28S115,40 100,40z" />
+    <path android:fillColor="#F06292" android:pathData="M85,55h30v4h-30z M90,65h20v4h-20z" />
+
+    <!-- Orange Ball -->
+    <path android:fillColor="#8D6E63" android:pathData="M160,50c-15,0 -28,12 -28,28s12,28,28,28s28,-12,28,-28S175,50 160,50z" />
+    <path android:fillColor="#FF9800" android:pathData="M145,65h30v4h-30z M150,75h20v4h-20z" />
+
+    <!-- Bottom Row -->
+    <!-- Rainbow Ball -->
+    <path android:fillColor="#8D6E63" android:pathData="M50,110c-18,0-32,14-32,32s14,32,32,32s32,-14,32,-32S68,110,50,110z" />
+    <path android:fillColor="#FFEB3B" android:pathData="M35,125h10v3h-10z" />
+    <path android:fillColor="#4CAF50" android:pathData="M55,135h10v3h-10z" />
+    <path android:fillColor="#2196F3" android:pathData="M40,145h10v3h-10z" />
+    <path android:fillColor="#F44336" android:pathData="M50,125h10v3h-10z" />
+
+    <!-- Blue Ball -->
+    <path android:fillColor="#8D6E63" android:pathData="M100,100c-20,0-35,15-35,35s15,35,35,35s35,-15,35,-35S120,100,100,100z" />
+    <path android:fillColor="#2196F3" android:pathData="M80,120h40v5h-40z M90,135h20v5h-20z" />
+
+    <!-- Red/Multi Ball -->
+    <path android:fillColor="#8D6E63" android:pathData="M150,110c-18,0-32,14-32,32s14,32,32,32s32,-14,32,-32S168,110,150,110z" />
+    <path android:fillColor="#F44336" android:pathData="M135,125h30v4h-30z M140,135h20v4h-20z" />
+</vector>

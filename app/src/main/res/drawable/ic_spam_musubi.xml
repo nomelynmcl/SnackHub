@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Black Plate -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M15,85 L105,85 L95,110 L25,110 Z" />
+
+    <!-- Musubi 1 (Left) -->
+    <!-- Rice -->
+    <path android:fillColor="#FFFFFF" android:pathData="M15,75h25v10h-25z" />
+    <!-- Egg -->
+    <path android:fillColor="#FFD54F" android:pathData="M15,70h25v5h-25z" />
+    <!-- Spam -->
+    <path android:fillColor="#C62828" android:pathData="M15,60h25v10h-25z" />
+    <!-- Nori wrap -->
+    <path android:fillColor="#000000" android:pathData="M22,60h10v25h-10z" />
+
+    <!-- Musubi 2 (Center) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M47,75h25v10h-25z" />
+    <path android:fillColor="#FFD54F" android:pathData="M47,70h25v5h-25z" />
+    <path android:fillColor="#C62828" android:pathData="M47,60h25v10h-25z" />
+    <path android:fillColor="#000000" android:pathData="M54,60h10v25h-10z" />
+
+    <!-- Musubi 3 (Right) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M80,75h25v10h-25z" />
+    <path android:fillColor="#FFD54F" android:pathData="M80,70h25v5h-25z" />
+    <path android:fillColor="#C62828" android:pathData="M80,60h25v10h-25z" />
+    <path android:fillColor="#000000" android:pathData="M87,60h10v25h-10z" />
+</vector>

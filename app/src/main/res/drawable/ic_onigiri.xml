@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Rectangular Plate (Light cream/tan) -->
+    <path
+        android:fillColor="#E8E4D9"
+        android:pathData="M15,130 L185,130 L175,185 L25,185 Z" />
+
+    <!-- Three Onigiri matching the photo -->
+    <!-- Onigiri 1 (Left) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60 L25,150 C23,155 27,162 33,162 L87,162 C93,162 97,155 95,150 L60,60 Z" />
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M45,162 L75,162 L75,125 L45,125 Z" />
+
+    <!-- Onigiri 2 (Middle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M105,55 L70,145 C68,150 72,157 78,157 L132,157 C138,157 142,150 140,145 L105,55 Z" />
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M90,157 L120,157 L120,120 L90,120 Z" />
+
+    <!-- Onigiri 3 (Right) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,75 L115,165 C113,170 117,177 123,177 L177,177 C183,177 187,170 185,165 L150,75 Z" />
+    <path
+        android:fillColor="#1C1C1C"
+        android:pathData="M135,177 L165,177 L165,140 L135,140 Z" />
+</vector>
