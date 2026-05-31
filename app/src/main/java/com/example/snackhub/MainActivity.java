@@ -45,11 +45,8 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void setupTopIcons() {
-        // Corrected ID to btnBack to match activity_main.xml
-        View btnBack = findViewById(R.id.btnBack);
-        if (btnBack != null) {
-            btnBack.setOnClickListener(v -> Toast.makeText(this, "Menu Clicked", Toast.LENGTH_SHORT).show());
-        }
+        // Back button was removed from activity_main.xml to clean up root screen,
+        // so we remove its code reference here to fix the compilation error.
 
         View btnRefresh = findViewById(R.id.btnRefresh);
         if (btnRefresh != null) {

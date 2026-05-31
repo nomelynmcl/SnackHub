@@ -6,8 +6,6 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
-import android.widget.ImageView;
-import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -25,25 +23,15 @@ public class RegisterActivity extends AppCompatActivity {
         regEmail = findViewById(R.id.regEmail);
         regPassword = findViewById(R.id.regPassword);
 
-        // Header back button
-        ImageView btnBack = findViewById(R.id.btnBack);
-        if (btnBack != null) {
-            btnBack.setOnClickListener(v -> finish());
-        }
-
-        // Functional Register Button with Validation
         Button btnRegisterSubmit = findViewById(R.id.btnRegisterSubmit);
         if (btnRegisterSubmit != null) {
             btnRegisterSubmit.setOnClickListener(v -> performRegistration());
         }
 
-        // Navigation back to Login
-        TextView btnBackToLogin = findViewById(R.id.btnBackToLogin);
+        View btnBackToLogin = findViewById(R.id.btnBackToLogin);
         if (btnBackToLogin != null) {
             btnBackToLogin.setOnClickListener(v -> finish());
         }
-
-        setupNavigation();
     }
 
     private void performRegistration() {
@@ -52,7 +40,7 @@ public class RegisterActivity extends AppCompatActivity {
         String password = regPassword.getText().toString().trim();
 
         if (TextUtils.isEmpty(name)) {
-            regName.setError("Full name is required");
+            regName.setError("Full Name is required");
             return;
         }
         if (TextUtils.isEmpty(email)) {
@@ -64,36 +52,10 @@ public class RegisterActivity extends AppCompatActivity {
             return;
         }
 
-        // Success simulation
-        Toast.makeText(this, "Welcome to SnackHub, " + name + "!", Toast.LENGTH_LONG).show();
+        // Mocking successful registration
+        Toast.makeText(this, "Account Created Successfully!", Toast.LENGTH_SHORT).show();
         Intent intent = new Intent(this, MainActivity.class);
         intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
         startActivity(intent);
-    }
-
-    private void setupNavigation() {
-        View navHome = findViewById(R.id.nav_home);
-        if (navHome != null) {
-            navHome.setOnClickListener(v -> {
-                Intent intent = new Intent(this, MainActivity.class);
-                intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
-                startActivity(intent);
-            });
-        }
-
-        View navHistory = findViewById(R.id.nav_history);
-        if (navHistory != null) {
-            navHistory.setOnClickListener(v -> startActivity(new Intent(this, OrderHistoryActivity.class)));
-        }
-
-        View navCart = findViewById(R.id.nav_cart);
-        if (navCart != null) {
-            navCart.setOnClickListener(v -> startActivity(new Intent(this, CartActivity.class)));
-        }
-
-        View navProfile = findViewById(R.id.nav_profile);
-        if (navProfile != null) {
-            navProfile.setOnClickListener(v -> startActivity(new Intent(this, SellerDashboardActivity.class)));
-        }
     }
 }
